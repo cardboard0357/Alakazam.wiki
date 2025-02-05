@@ -8,7 +8,7 @@ the biome heart can be obtained by crafting it the crafting recipe is shown belo
 
 ## Usage
 
-The biome heart can be used by placing certain blocks under it the ist goes as follows
+The biome heart can be used by placing certain blocks under it the list goes as follows
 
 slime block: swamp
 
